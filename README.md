@@ -2,10 +2,10 @@
 
 Project-VIGIL is an Extended Detection and Response (XDR) simulation that correlates identity-based security events (logins) with endpoint-based telemetry (process execution).
 
-## 🎯 Objective
+## Objective
 To detect and prioritize attack chains where a suspicious login is followed by the execution of administrative or discovery tools within a critical time window (5 minutes).
 
-## 🛠️ Architecture
+## Architecture
 
 ### 1. Data Silos (CSV)
 - **`auth_logs.csv`**: Contains login metadata (User ID, IP, Location, Status).
@@ -19,7 +19,7 @@ To detect and prioritize attack chains where a suspicious login is followed by t
     - **Tooling**: Use of `powershell`, `net user`, `whoami`, etc., triggers a **CRITICAL** alert.
 - **`reporter.py`**: Formats the correlated events into a human-readable **Forensic Timeline**.
 
-## 🚀 Usage
+##  Usage
 
 1. **Install Dependencies**:
    ```bash
@@ -36,7 +36,7 @@ To detect and prioritize attack chains where a suspicious login is followed by t
    python main.py
    ```
 
-## 📊 Sample Output
+##  Sample Output
 ```text
 INCIDENT #1 | RISK: CRITICAL - Lateral Movement / Discovery Tools (powershell.exe, whoami)
   [2026-05-02 20:10:00] USER 'user_99' logged in from Russia (45.11.22.33)
@@ -44,5 +44,5 @@ INCIDENT #1 | RISK: CRITICAL - Lateral Movement / Discovery Tools (powershell.ex
   [2026-05-02 20:13:00] EXECUTED: whoami /all
 ```
 
-## 🛡️ License
+##  License
 Distributed under the MIT License.
